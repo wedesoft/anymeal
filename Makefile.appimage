@@ -7,7 +7,7 @@
 # ./configure --prefix=/usr
 # make clean
 # make -j `nproc`
-# make check
+# make check -j `nproc`
 # make -f Makefile.appimage
 
 
