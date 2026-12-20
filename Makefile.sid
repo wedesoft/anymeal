@@ -40,7 +40,7 @@ docker/anymeal.tar.xz: anymeal-$(VERSION).tar.xz
 docker/anymeal.tar.xz.asc: anymeal-$(VERSION).tar.xz.asc
 	cp $< $@
 
-docker/debian:: debian
+docker/debian:: debian debian/clean
 	cp -a $< docker
 
 docker/configure.ac: configure.ac
