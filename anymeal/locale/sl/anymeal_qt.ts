@@ -128,122 +128,122 @@
         <translation>kg/l</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="104"/>
+        <location filename="../../converter_window.cc" line="113"/>
         <source>rolled oats</source>
         <translation>ovseni kosmiči</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="105"/>
+        <location filename="../../converter_window.cc" line="114"/>
         <source>bread crumbs</source>
         <translation>krušne drobtine</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="106"/>
+        <location filename="../../converter_window.cc" line="115"/>
         <source>desiccated coconut</source>
         <translation>kokosova moka</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="107"/>
+        <location filename="../../converter_window.cc" line="116"/>
         <source>cornflour</source>
         <translation>koruzna moka</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="108"/>
+        <location filename="../../converter_window.cc" line="117"/>
         <source>cocoa</source>
         <translation>kakav</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="109"/>
+        <location filename="../../converter_window.cc" line="118"/>
         <source>ground almonds</source>
         <translation>mleti mandlji</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="110"/>
+        <location filename="../../converter_window.cc" line="119"/>
         <source>shredded suet</source>
         <translation>ocvirki</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="111"/>
+        <location filename="../../converter_window.cc" line="120"/>
         <source>sugar</source>
         <translation>sladkor</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="112"/>
+        <location filename="../../converter_window.cc" line="121"/>
         <source>rice</source>
         <translation>riž</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="113"/>
+        <location filename="../../converter_window.cc" line="122"/>
         <source>haricots</source>
         <translation>fižol</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="114"/>
+        <location filename="../../converter_window.cc" line="123"/>
         <source>lentils</source>
         <translation>leča</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="115"/>
+        <location filename="../../converter_window.cc" line="124"/>
         <source>barley</source>
         <translation>ječmen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="116"/>
+        <location filename="../../converter_window.cc" line="125"/>
         <source>peas</source>
         <translation>grah</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="117"/>
+        <location filename="../../converter_window.cc" line="126"/>
         <source>sultana</source>
         <translation>rozine</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="118"/>
+        <location filename="../../converter_window.cc" line="127"/>
         <source>tapioca</source>
         <translation>tapioka</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="119"/>
+        <location filename="../../converter_window.cc" line="128"/>
         <source>ground rice</source>
         <translation>mleti riž</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="120"/>
+        <location filename="../../converter_window.cc" line="129"/>
         <source>currants</source>
         <translation>ribez</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="121"/>
+        <location filename="../../converter_window.cc" line="130"/>
         <source>semolina</source>
         <translation>gres</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="122"/>
+        <location filename="../../converter_window.cc" line="131"/>
         <source>raisins</source>
         <translation>rozine</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="123"/>
+        <location filename="../../converter_window.cc" line="132"/>
         <source>custard powder</source>
         <translation>puding</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="124"/>
+        <location filename="../../converter_window.cc" line="133"/>
         <source>flour</source>
         <translation>moka</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="125"/>
+        <location filename="../../converter_window.cc" line="134"/>
         <source>milk</source>
         <translation>mleko</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="126"/>
+        <location filename="../../converter_window.cc" line="135"/>
         <source>icing sugar</source>
         <translation>sladkor v prahu</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="127"/>
+        <location filename="../../converter_window.cc" line="136"/>
         <source>Custom</source>
         <translation>po meri</translation>
     </message>
@@ -890,17 +890,17 @@
         <translation type="vanished">toolBar</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="287"/>
+        <location filename="../../main_window.ui" line="288"/>
         <source>&amp;Quit</source>
         <translation>&amp;Izhod</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="296"/>
+        <location filename="../../main_window.ui" line="297"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="305"/>
+        <location filename="../../main_window.ui" line="306"/>
         <source>&amp;Import recipes</source>
         <translation>&amp;Uvozi recepte</translation>
     </message>
@@ -937,205 +937,205 @@
         <translation>Jezik</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="259"/>
+        <location filename="../../main_window.ui" line="260"/>
         <source>Tool Bar</source>
         <translation>Orodna vrstica</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="290"/>
-        <location filename="../../main_window.ui" line="293"/>
+        <location filename="../../main_window.ui" line="291"/>
+        <location filename="../../main_window.ui" line="294"/>
         <source>Exit application</source>
         <translation>Zapusti aplikacijo</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="308"/>
-        <location filename="../../main_window.ui" line="311"/>
+        <location filename="../../main_window.ui" line="309"/>
+        <location filename="../../main_window.ui" line="312"/>
         <source>Read MealMaster recipes from files</source>
         <translation>Preberi MealMaster recepte iz datotek</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="314"/>
+        <location filename="../../main_window.ui" line="315"/>
         <source>Ctrl+I</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="323"/>
+        <location filename="../../main_window.ui" line="324"/>
         <source>Print p&amp;review</source>
         <translation>Predogled &amp;tiskanja</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="326"/>
-        <location filename="../../main_window.ui" line="329"/>
+        <location filename="../../main_window.ui" line="327"/>
+        <location filename="../../main_window.ui" line="330"/>
         <source>Print preview of current recipe</source>
         <translation>Predogled tiskanja trenutnega recepta</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="332"/>
+        <location filename="../../main_window.ui" line="333"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="341"/>
+        <location filename="../../main_window.ui" line="342"/>
         <source>&amp;Print recipe</source>
         <translation>Natisni &amp;recept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="344"/>
-        <location filename="../../main_window.ui" line="347"/>
+        <location filename="../../main_window.ui" line="345"/>
+        <location filename="../../main_window.ui" line="348"/>
         <source>Print current recipe</source>
         <translation>Natisni trenutni recept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="350"/>
+        <location filename="../../main_window.ui" line="351"/>
         <source>Ctrl+P</source>
         <translation>Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="359"/>
+        <location filename="../../main_window.ui" line="360"/>
         <source>A&amp;bout AnyMeal</source>
         <translation>O &amp;AnyMeal</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="365"/>
+        <location filename="../../main_window.ui" line="366"/>
         <source>Ctrl+B</source>
         <translation>Ctrl+B</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="374"/>
+        <location filename="../../main_window.ui" line="375"/>
         <source>&amp;Delete recipes</source>
         <translation>Izbriši &amp;recepte</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="377"/>
-        <location filename="../../main_window.ui" line="380"/>
+        <location filename="../../main_window.ui" line="378"/>
+        <location filename="../../main_window.ui" line="381"/>
         <source>Delete selected recipes</source>
         <translation>Izbriši izbrane recepte</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="383"/>
+        <location filename="../../main_window.ui" line="384"/>
         <source>Del</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="392"/>
+        <location filename="../../main_window.ui" line="393"/>
         <source>Exp&amp;ort recipes</source>
         <translation>Izvozi &amp;recepte</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="395"/>
-        <location filename="../../main_window.ui" line="398"/>
+        <location filename="../../main_window.ui" line="396"/>
+        <location filename="../../main_window.ui" line="399"/>
         <source>Write MealMaster recipes to file</source>
         <translation>Zapišite MealMaster recepte v datoteko</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="401"/>
+        <location filename="../../main_window.ui" line="402"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="410"/>
+        <location filename="../../main_window.ui" line="411"/>
         <source>&amp;Edit Recipe</source>
         <translation>Uredi &amp;recept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="413"/>
-        <location filename="../../main_window.ui" line="416"/>
+        <location filename="../../main_window.ui" line="414"/>
+        <location filename="../../main_window.ui" line="417"/>
         <source>Edit current recipe</source>
         <translation>Uredi trenutni recept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="428"/>
+        <location filename="../../main_window.ui" line="429"/>
         <source>Collect &amp;Garbage</source>
         <translation>Počisti &amp;smeti</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="431"/>
-        <location filename="../../main_window.ui" line="434"/>
+        <location filename="../../main_window.ui" line="432"/>
+        <location filename="../../main_window.ui" line="435"/>
         <source>Delete unused categories and ingredients</source>
         <translation>Izbriše neuporabljene kategorije in sestavine</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="437"/>
+        <location filename="../../main_window.ui" line="438"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="446"/>
+        <location filename="../../main_window.ui" line="447"/>
         <source>Add &amp;to Category</source>
         <translation>Dodaj v &amp;kategorijo</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="455"/>
+        <location filename="../../main_window.ui" line="456"/>
         <source>Ctrl+T</source>
         <translation>Ctrl+Z</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="464"/>
+        <location filename="../../main_window.ui" line="465"/>
         <source>&amp;Remove from Category</source>
         <translation>&amp;Odstrani iz kategorije</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="467"/>
+        <location filename="../../main_window.ui" line="468"/>
         <source>Remove from Category</source>
         <translation>Odstrani iz kategorije</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="470"/>
+        <location filename="../../main_window.ui" line="471"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="479"/>
+        <location filename="../../main_window.ui" line="480"/>
         <source>Open Co&amp;nverter Window</source>
         <translation>Odpri ok&amp;no pretvornika</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="482"/>
+        <location filename="../../main_window.ui" line="483"/>
         <source>Open Converter Window</source>
         <translation>Odpre okno pretvornika</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="485"/>
+        <location filename="../../main_window.ui" line="486"/>
         <source>Ctrl+U</source>
         <translation>Ctrl+U</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="518"/>
+        <location filename="../../main_window.ui" line="519"/>
         <source>Ctrl+N</source>
         <translation>Ctrl+N</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="527"/>
+        <location filename="../../main_window.ui" line="528"/>
         <source>English</source>
         <translation>Angleščina</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="536"/>
+        <location filename="../../main_window.ui" line="537"/>
         <source>German</source>
         <translation>Nemški</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="545"/>
+        <location filename="../../main_window.ui" line="546"/>
         <source>French</source>
         <translation>Francosko</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="554"/>
+        <location filename="../../main_window.ui" line="555"/>
         <source>Italian</source>
         <translation>Italijanščina</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="563"/>
+        <location filename="../../main_window.ui" line="564"/>
         <source>Georgian</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="572"/>
+        <location filename="../../main_window.ui" line="573"/>
         <source>Slovenian</source>
         <translation>Slovenščina</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="581"/>
+        <location filename="../../main_window.ui" line="582"/>
         <source>Dutch</source>
         <translation>Nizozemščina</translation>
     </message>
@@ -1145,24 +1145,24 @@
         <translation>Švedščina</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="494"/>
+        <location filename="../../main_window.ui" line="495"/>
         <source>Remove duplicates</source>
         <translation>Odstrani podvojitve</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="497"/>
-        <location filename="../../main_window.ui" line="500"/>
+        <location filename="../../main_window.ui" line="498"/>
+        <location filename="../../main_window.ui" line="501"/>
         <source>Remove duplicates in selected recipes</source>
         <translation>Odstrani podvojitve med izbranimi recepti</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="509"/>
+        <location filename="../../main_window.ui" line="510"/>
         <source>New</source>
         <translation>Nov</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="512"/>
-        <location filename="../../main_window.ui" line="515"/>
+        <location filename="../../main_window.ui" line="513"/>
+        <location filename="../../main_window.ui" line="516"/>
         <source>New recipe</source>
         <translation>Nov recept</translation>
     </message>
@@ -1171,8 +1171,8 @@
         <translation type="vanished">&amp;Dodaj v kategorijo</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="449"/>
-        <location filename="../../main_window.ui" line="452"/>
+        <location filename="../../main_window.ui" line="450"/>
+        <location filename="../../main_window.ui" line="453"/>
         <source>Add selected recipes to a category</source>
         <translation>Doda izbrane recepte v kategorijo</translation>
     </message>
@@ -1185,35 +1185,35 @@
         <translation type="vanished">Izvozi &amp;recepte</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="419"/>
+        <location filename="../../main_window.ui" line="420"/>
         <source>Ctrl+E</source>
         <translation>Ctrl+E</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="105"/>
+        <location filename="../../main_window.cc" line="106"/>
         <source>Error Opening Database</source>
         <translation>Napaka pri odpiranju zbirke podatkov</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="202"/>
+        <location filename="../../main_window.cc" line="208"/>
         <source>Import MealMaster Files</source>
         <translation>Uvozite MealMaster datoteke</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="202"/>
-        <location filename="../../main_window.cc" line="579"/>
+        <location filename="../../main_window.cc" line="208"/>
+        <location filename="../../main_window.cc" line="585"/>
         <source>MealMaster (*.mm *.MM *.mmf *.MMF);;Text (*.txt *.TXT);;All files (*)</source>
         <translation>MealMaster (*.mm *.MM *.mmf *.MMF);;Besedilo (*.txt *.TXT);;Vse datoteke (*)</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="208"/>
+        <location filename="../../main_window.cc" line="214"/>
         <source>Importing files ...</source>
         <translation>Uvažanje datotek ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="208"/>
-        <location filename="../../main_window.cc" line="586"/>
-        <location filename="../../main_window.cc" line="687"/>
+        <location filename="../../main_window.cc" line="214"/>
+        <location filename="../../main_window.cc" line="592"/>
+        <location filename="../../main_window.cc" line="693"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
@@ -1222,60 +1222,60 @@
         <translation type="vanished">Obdelava datoteke %1 ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="218"/>
+        <location filename="../../main_window.cc" line="224"/>
         <source>%1 imported and %2 failed ...</source>
         <translation>%1 uvoženo in %2 neuspešno ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="232"/>
+        <location filename="../../main_window.cc" line="238"/>
         <source>Rejected recipe: </source>
         <translation>Zavrnjen recept: </translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="237"/>
-        <location filename="../../main_window.cc" line="256"/>
-        <location filename="../../main_window.cc" line="610"/>
-        <location filename="../../main_window.cc" line="618"/>
+        <location filename="../../main_window.cc" line="243"/>
+        <location filename="../../main_window.cc" line="262"/>
+        <location filename="../../main_window.cc" line="616"/>
+        <location filename="../../main_window.cc" line="624"/>
         <source>Error writing to file </source>
         <translation>Napaka pri pisanju v datoteko </translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="267"/>
+        <location filename="../../main_window.cc" line="273"/>
         <source>Recipes Imported</source>
         <translation>Recepti so uvoženi</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="267"/>
+        <location filename="../../main_window.cc" line="273"/>
         <source>%1 imported and %2 failed.</source>
         <translation>%1 uvoženo in %2 neuspešno</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="271"/>
+        <location filename="../../main_window.cc" line="277"/>
         <source>Error While Importing</source>
         <translation>Napaka pri uvozu</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="282"/>
+        <location filename="../../main_window.cc" line="288"/>
         <source>Edit current recipe, a copy of the recipe, a new recipe, or cancel?</source>
         <translation>Uredi trenutni recept, kopijo recepta, nov recept ali prekliči?</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="283"/>
+        <location filename="../../main_window.cc" line="289"/>
         <source>&amp;Edit Current</source>
         <translation>&amp;Uredi trenutni</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="284"/>
+        <location filename="../../main_window.cc" line="290"/>
         <source>Edit C&amp;opy</source>
         <translation>Uredi k&amp;opijo</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="285"/>
+        <location filename="../../main_window.cc" line="291"/>
         <source>Edit &amp;New</source>
         <translation>Uredi &amp;nov</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="314"/>
+        <location filename="../../main_window.cc" line="320"/>
         <source>Title</source>
         <translation>Ime jedi</translation>
     </message>
@@ -1284,122 +1284,122 @@
         <translation type="vanished">Kategorija</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="316"/>
+        <location filename="../../main_window.cc" line="322"/>
         <source>Servings</source>
         <translation>Porcije</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="365"/>
+        <location filename="../../main_window.cc" line="371"/>
         <source>Error While Updating Recipe</source>
         <translation>Napaka pri posodabljanju recepta</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="390"/>
+        <location filename="../../main_window.cc" line="396"/>
         <source>Error Adding Recipes to Category</source>
         <translation>Napaka dodajanja receptov v kategorijo</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="416"/>
+        <location filename="../../main_window.cc" line="422"/>
         <source>Error Removing Recipes from Category</source>
         <translation>Napaka pri odstranjevanju receptov iz kategorije</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="435"/>
+        <location filename="../../main_window.cc" line="441"/>
         <source>Error Collecting Garbage</source>
         <translation>Napaka pri odstranjevanju smeti</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="478"/>
+        <location filename="../../main_window.cc" line="484"/>
         <source>title</source>
         <translation>ime jedi</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="486"/>
+        <location filename="../../main_window.cc" line="492"/>
         <source>category</source>
         <translation>kategorija</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="489"/>
+        <location filename="../../main_window.cc" line="495"/>
         <source>not category</source>
         <translation>brez kategorije</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="498"/>
+        <location filename="../../main_window.cc" line="504"/>
         <source>ingredient</source>
         <translation>sestavina</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="501"/>
+        <location filename="../../main_window.cc" line="507"/>
         <source>not ingredient</source>
         <translation>brez sestavin</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="605"/>
+        <location filename="../../main_window.cc" line="611"/>
         <source>Failed recipe: </source>
         <translation>Neuspešni recept: </translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="687"/>
+        <location filename="../../main_window.cc" line="693"/>
         <source>Detecting duplicates ...</source>
         <translation>Iskanje podvojitev ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="690"/>
+        <location filename="../../main_window.cc" line="696"/>
         <source>Found %1 duplicates ...</source>
         <translation>Najdeno %1 podvojitev ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="362"/>
+        <location filename="../../main_window.ui" line="363"/>
         <source>About AnyMeal</source>
         <translation>O AnyMeal</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="189"/>
+        <location filename="../../main_window.cc" line="195"/>
         <source>Showing %1 recipes ...</source>
         <translation>Prikazano %1 receptov ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="252"/>
+        <location filename="../../main_window.cc" line="258"/>
         <source>Unexpected end of file in %1</source>
         <translation>Nepričakovan konec datoteke v %1</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="286"/>
+        <location filename="../../main_window.cc" line="292"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Prekliči</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="444"/>
+        <location filename="../../main_window.cc" line="450"/>
         <source>About AnyMeal %1</source>
         <translation>O AnyMeal %1</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="511"/>
+        <location filename="../../main_window.cc" line="517"/>
         <source>Error Filtering Recipes</source>
         <translation>Napaka pri filtriranju receptov</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="526"/>
+        <location filename="../../main_window.cc" line="532"/>
         <source>Error Resetting Selection</source>
         <translation>Napaka pri ponastavitvi izbire</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="546"/>
+        <location filename="../../main_window.cc" line="552"/>
         <source>Error fetching recipe</source>
         <translation>Napaka pri pridobivanju recepta</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="579"/>
+        <location filename="../../main_window.cc" line="585"/>
         <source>Export MealMaster File</source>
         <translation>Izvozi MealMaster datoteko</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="586"/>
+        <location filename="../../main_window.cc" line="592"/>
         <source>Exporting recipes ...</source>
         <translation>Izvažanje receptov ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="621"/>
+        <location filename="../../main_window.cc" line="627"/>
         <source>%1 exported and %2 failed ...</source>
         <translation>%1 je izvožen, %2 pa ni uspel ...</translation>
     </message>
@@ -1408,32 +1408,32 @@
         <translation type="vanished">%1 izvožen in %2 neuspešnen</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="624"/>
+        <location filename="../../main_window.cc" line="630"/>
         <source>Recipes Exported</source>
         <translation>Izvoženih receptov</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="624"/>
+        <location filename="../../main_window.cc" line="630"/>
         <source>%1 exported and %2 failed.</source>
         <translation>%1 izvožen in %2 neuspešen.</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="628"/>
+        <location filename="../../main_window.cc" line="634"/>
         <source>Error While Exporting</source>
         <translation>Napaka pri izvažanju</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="636"/>
+        <location filename="../../main_window.cc" line="642"/>
         <source>Delete Recipes</source>
         <translation>Izbriši recepte</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="636"/>
+        <location filename="../../main_window.cc" line="642"/>
         <source>Do you want to delete the selected recipes?</source>
         <translation>Ali želite izbrisati izbrane recepte?</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="655"/>
+        <location filename="../../main_window.cc" line="661"/>
         <source>Error Deleting Recipes</source>
         <translation>Napaka pri brisanju receptov</translation>
     </message>

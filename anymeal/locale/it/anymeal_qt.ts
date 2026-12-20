@@ -116,122 +116,122 @@
         <translation>?</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="104"/>
+        <location filename="../../converter_window.cc" line="113"/>
         <source>rolled oats</source>
         <translation>fiocchi d&apos;avena</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="105"/>
+        <location filename="../../converter_window.cc" line="114"/>
         <source>bread crumbs</source>
         <translation>pangrattato</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="106"/>
+        <location filename="../../converter_window.cc" line="115"/>
         <source>desiccated coconut</source>
         <translation>cocco essiccato</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="107"/>
+        <location filename="../../converter_window.cc" line="116"/>
         <source>cornflour</source>
         <translation>maizena</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="108"/>
+        <location filename="../../converter_window.cc" line="117"/>
         <source>cocoa</source>
         <translation>cacao</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="109"/>
+        <location filename="../../converter_window.cc" line="118"/>
         <source>ground almonds</source>
         <translation>mandorle tritate</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="110"/>
+        <location filename="../../converter_window.cc" line="119"/>
         <source>shredded suet</source>
         <translation>sego tritato</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="111"/>
+        <location filename="../../converter_window.cc" line="120"/>
         <source>sugar</source>
         <translation>zucchero</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="112"/>
+        <location filename="../../converter_window.cc" line="121"/>
         <source>rice</source>
         <translation>riso</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="113"/>
+        <location filename="../../converter_window.cc" line="122"/>
         <source>haricots</source>
         <translation>fagioli</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="114"/>
+        <location filename="../../converter_window.cc" line="123"/>
         <source>lentils</source>
         <translation>lenticchie</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="115"/>
+        <location filename="../../converter_window.cc" line="124"/>
         <source>barley</source>
         <translation>orzo</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="116"/>
+        <location filename="../../converter_window.cc" line="125"/>
         <source>peas</source>
         <translation>piselli</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="117"/>
+        <location filename="../../converter_window.cc" line="126"/>
         <source>sultana</source>
         <translation>uva sultanina</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="118"/>
+        <location filename="../../converter_window.cc" line="127"/>
         <source>tapioca</source>
         <translation>tapioca</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="119"/>
+        <location filename="../../converter_window.cc" line="128"/>
         <source>ground rice</source>
         <translation>riso macinato</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="120"/>
+        <location filename="../../converter_window.cc" line="129"/>
         <source>currants</source>
         <translation>ribes</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="121"/>
+        <location filename="../../converter_window.cc" line="130"/>
         <source>semolina</source>
         <translation>semolino</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="122"/>
+        <location filename="../../converter_window.cc" line="131"/>
         <source>raisins</source>
         <translation>uvetta</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="123"/>
+        <location filename="../../converter_window.cc" line="132"/>
         <source>custard powder</source>
         <translation>preparato per crema pasticcera</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="124"/>
+        <location filename="../../converter_window.cc" line="133"/>
         <source>flour</source>
         <translation>farina</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="125"/>
+        <location filename="../../converter_window.cc" line="134"/>
         <source>milk</source>
         <translation>latte</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="126"/>
+        <location filename="../../converter_window.cc" line="135"/>
         <source>icing sugar</source>
         <translation>zucchero a velo</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="127"/>
+        <location filename="../../converter_window.cc" line="136"/>
         <source>Custom</source>
         <translation>Personalizzato</translation>
     </message>
@@ -882,236 +882,236 @@
         <translation>Lingua</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="259"/>
+        <location filename="../../main_window.ui" line="260"/>
         <source>Tool Bar</source>
         <translation>Barra degli strumenti</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="287"/>
+        <location filename="../../main_window.ui" line="288"/>
         <source>&amp;Quit</source>
         <translation>&amp;Esci</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="290"/>
-        <location filename="../../main_window.ui" line="293"/>
+        <location filename="../../main_window.ui" line="291"/>
+        <location filename="../../main_window.ui" line="294"/>
         <source>Exit application</source>
         <translation>Esci dall&apos;applicazione</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="296"/>
+        <location filename="../../main_window.ui" line="297"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="305"/>
+        <location filename="../../main_window.ui" line="306"/>
         <source>&amp;Import recipes</source>
         <translation>&amp;Importa le ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="308"/>
-        <location filename="../../main_window.ui" line="311"/>
+        <location filename="../../main_window.ui" line="309"/>
+        <location filename="../../main_window.ui" line="312"/>
         <source>Read MealMaster recipes from files</source>
         <translation>Leggi le ricette di MealMaster dai file</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="314"/>
+        <location filename="../../main_window.ui" line="315"/>
         <source>Ctrl+I</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="323"/>
+        <location filename="../../main_window.ui" line="324"/>
         <source>Print p&amp;review</source>
         <translation>Antep&amp;rima di stampa</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="326"/>
-        <location filename="../../main_window.ui" line="329"/>
+        <location filename="../../main_window.ui" line="327"/>
+        <location filename="../../main_window.ui" line="330"/>
         <source>Print preview of current recipe</source>
         <translation>Anteprima di stampa della ricetta corrente</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="332"/>
+        <location filename="../../main_window.ui" line="333"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="341"/>
+        <location filename="../../main_window.ui" line="342"/>
         <source>&amp;Print recipe</source>
         <translation>Stam&amp;pa la ricetta</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="344"/>
-        <location filename="../../main_window.ui" line="347"/>
+        <location filename="../../main_window.ui" line="345"/>
+        <location filename="../../main_window.ui" line="348"/>
         <source>Print current recipe</source>
         <translation>Stampa la ricetta attuale</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="350"/>
+        <location filename="../../main_window.ui" line="351"/>
         <source>Ctrl+P</source>
         <translation>Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="359"/>
+        <location filename="../../main_window.ui" line="360"/>
         <source>A&amp;bout AnyMeal</source>
         <translation>&amp;Riguardo a AnyMeal</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="362"/>
+        <location filename="../../main_window.ui" line="363"/>
         <source>About AnyMeal</source>
         <translation>Riguardo a AnyMeal</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="365"/>
+        <location filename="../../main_window.ui" line="366"/>
         <source>Ctrl+B</source>
         <translation>Ctrl+B</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="374"/>
+        <location filename="../../main_window.ui" line="375"/>
         <source>&amp;Delete recipes</source>
         <translation>Cance&amp;lla le ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="377"/>
-        <location filename="../../main_window.ui" line="380"/>
+        <location filename="../../main_window.ui" line="378"/>
+        <location filename="../../main_window.ui" line="381"/>
         <source>Delete selected recipes</source>
         <translation>Cancella le ricette selezionate</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="383"/>
+        <location filename="../../main_window.ui" line="384"/>
         <source>Del</source>
         <translation>Canc</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="392"/>
+        <location filename="../../main_window.ui" line="393"/>
         <source>Exp&amp;ort recipes</source>
         <translation>Esp&amp;orta le ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="395"/>
-        <location filename="../../main_window.ui" line="398"/>
+        <location filename="../../main_window.ui" line="396"/>
+        <location filename="../../main_window.ui" line="399"/>
         <source>Write MealMaster recipes to file</source>
         <translation>Scrivi ricette MealMaster su file</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="401"/>
+        <location filename="../../main_window.ui" line="402"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="410"/>
+        <location filename="../../main_window.ui" line="411"/>
         <source>&amp;Edit Recipe</source>
         <translation>Modifica la ric&amp;etta</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="413"/>
-        <location filename="../../main_window.ui" line="416"/>
+        <location filename="../../main_window.ui" line="414"/>
+        <location filename="../../main_window.ui" line="417"/>
         <source>Edit current recipe</source>
         <translation>Modifica la ricetta corrente</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="419"/>
+        <location filename="../../main_window.ui" line="420"/>
         <source>Ctrl+E</source>
         <translation>Ctrl+E</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="428"/>
+        <location filename="../../main_window.ui" line="429"/>
         <source>Collect &amp;Garbage</source>
         <translation>Racco&amp;gli la spazzatura</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="431"/>
-        <location filename="../../main_window.ui" line="434"/>
+        <location filename="../../main_window.ui" line="432"/>
+        <location filename="../../main_window.ui" line="435"/>
         <source>Delete unused categories and ingredients</source>
         <translation>Elimina le categorie e gli ingredienti inutilizzati</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="437"/>
+        <location filename="../../main_window.ui" line="438"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="446"/>
+        <location filename="../../main_window.ui" line="447"/>
         <source>Add &amp;to Category</source>
         <translation>Aggiungi alla ca&amp;tegoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="449"/>
-        <location filename="../../main_window.ui" line="452"/>
+        <location filename="../../main_window.ui" line="450"/>
+        <location filename="../../main_window.ui" line="453"/>
         <source>Add selected recipes to a category</source>
         <translation>Aggiungi le ricette selezionate a una categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="455"/>
+        <location filename="../../main_window.ui" line="456"/>
         <source>Ctrl+T</source>
         <translation>Ctrl+T</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="464"/>
+        <location filename="../../main_window.ui" line="465"/>
         <source>&amp;Remove from Category</source>
         <translation>&amp;Rimuovi dalla Categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="467"/>
+        <location filename="../../main_window.ui" line="468"/>
         <source>Remove from Category</source>
         <translation>Rimuovi dalla Categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="470"/>
+        <location filename="../../main_window.ui" line="471"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="479"/>
+        <location filename="../../main_window.ui" line="480"/>
         <source>Open Co&amp;nverter Window</source>
         <translation>Aprire la finestra del co&amp;nvertitore</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="482"/>
+        <location filename="../../main_window.ui" line="483"/>
         <source>Open Converter Window</source>
         <translation>Aprire la finestra del convertitore</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="485"/>
+        <location filename="../../main_window.ui" line="486"/>
         <source>Ctrl+U</source>
         <translation>Ctrl+U</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="518"/>
+        <location filename="../../main_window.ui" line="519"/>
         <source>Ctrl+N</source>
         <translation>Ctrl+N</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="527"/>
+        <location filename="../../main_window.ui" line="528"/>
         <source>English</source>
         <translation>Inglese</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="536"/>
+        <location filename="../../main_window.ui" line="537"/>
         <source>German</source>
         <translation>Tedesca</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="545"/>
+        <location filename="../../main_window.ui" line="546"/>
         <source>French</source>
         <translation>Francese</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="554"/>
+        <location filename="../../main_window.ui" line="555"/>
         <source>Italian</source>
         <translation>Italiana</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="563"/>
+        <location filename="../../main_window.ui" line="564"/>
         <source>Georgian</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="572"/>
+        <location filename="../../main_window.ui" line="573"/>
         <source>Slovenian</source>
         <translation>Slovena</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="581"/>
+        <location filename="../../main_window.ui" line="582"/>
         <source>Dutch</source>
         <translation>Olandese</translation>
     </message>
@@ -1121,125 +1121,125 @@
         <translation>Svedese</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="494"/>
+        <location filename="../../main_window.ui" line="495"/>
         <source>Remove duplicates</source>
         <translation>Rimuovere i duplicati</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="497"/>
-        <location filename="../../main_window.ui" line="500"/>
+        <location filename="../../main_window.ui" line="498"/>
+        <location filename="../../main_window.ui" line="501"/>
         <source>Remove duplicates in selected recipes</source>
         <translation>Rimuovere i duplicati nelle ricette selezionate</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="509"/>
+        <location filename="../../main_window.ui" line="510"/>
         <source>New</source>
         <translation>Nuova</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="512"/>
-        <location filename="../../main_window.ui" line="515"/>
+        <location filename="../../main_window.ui" line="513"/>
+        <location filename="../../main_window.ui" line="516"/>
         <source>New recipe</source>
         <translation>Nuova ricetta</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="105"/>
+        <location filename="../../main_window.cc" line="106"/>
         <source>Error Opening Database</source>
         <translation>Errore nell&apos;apertura del database</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="189"/>
+        <location filename="../../main_window.cc" line="195"/>
         <source>Showing %1 recipes ...</source>
         <translation>Mostrando %1 ricette ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="202"/>
+        <location filename="../../main_window.cc" line="208"/>
         <source>Import MealMaster Files</source>
         <translation>Importa File MealMaster</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="202"/>
-        <location filename="../../main_window.cc" line="579"/>
+        <location filename="../../main_window.cc" line="208"/>
+        <location filename="../../main_window.cc" line="585"/>
         <source>MealMaster (*.mm *.MM *.mmf *.MMF);;Text (*.txt *.TXT);;All files (*)</source>
         <translation>MealMaster (*.mm *.MM *.mmf *.MMF);;Testo (*.txt *.TXT);;Tutti i file (*)</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="208"/>
+        <location filename="../../main_window.cc" line="214"/>
         <source>Importing files ...</source>
         <translation>Importanto file ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="208"/>
-        <location filename="../../main_window.cc" line="586"/>
-        <location filename="../../main_window.cc" line="687"/>
+        <location filename="../../main_window.cc" line="214"/>
+        <location filename="../../main_window.cc" line="592"/>
+        <location filename="../../main_window.cc" line="693"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="218"/>
+        <location filename="../../main_window.cc" line="224"/>
         <source>%1 imported and %2 failed ...</source>
         <translation>%1 importato e %2 fallito ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="232"/>
+        <location filename="../../main_window.cc" line="238"/>
         <source>Rejected recipe: </source>
         <translation>Ricetta rifiutata: </translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="237"/>
-        <location filename="../../main_window.cc" line="256"/>
-        <location filename="../../main_window.cc" line="610"/>
-        <location filename="../../main_window.cc" line="618"/>
+        <location filename="../../main_window.cc" line="243"/>
+        <location filename="../../main_window.cc" line="262"/>
+        <location filename="../../main_window.cc" line="616"/>
+        <location filename="../../main_window.cc" line="624"/>
         <source>Error writing to file </source>
         <translation>Errore nella scrittura del file </translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="267"/>
+        <location filename="../../main_window.cc" line="273"/>
         <source>Recipes Imported</source>
         <translation>Ricette Importate</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="267"/>
+        <location filename="../../main_window.cc" line="273"/>
         <source>%1 imported and %2 failed.</source>
         <translation>%1 importato e %2 fallito.</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="271"/>
+        <location filename="../../main_window.cc" line="277"/>
         <source>Error While Importing</source>
         <translation>Errore durante l&apos;importazione</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="282"/>
+        <location filename="../../main_window.cc" line="288"/>
         <source>Edit current recipe, a copy of the recipe, a new recipe, or cancel?</source>
         <translation>Modificare la ricetta corrente, una copia della ricetta, una nuova ricetta o annullare?</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="283"/>
+        <location filename="../../main_window.cc" line="289"/>
         <source>&amp;Edit Current</source>
         <translation>Modifica corrent&amp;e</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="284"/>
+        <location filename="../../main_window.cc" line="290"/>
         <source>Edit C&amp;opy</source>
         <translation>Modifica c&amp;opia</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="285"/>
+        <location filename="../../main_window.cc" line="291"/>
         <source>Edit &amp;New</source>
         <translation>Modifica &amp;Nuovo</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="286"/>
+        <location filename="../../main_window.cc" line="292"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Annulla</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="314"/>
+        <location filename="../../main_window.cc" line="320"/>
         <source>Title</source>
         <translation>Titolo</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="478"/>
+        <location filename="../../main_window.cc" line="484"/>
         <source>title</source>
         <translation>titolo</translation>
     </message>
@@ -1248,132 +1248,132 @@
         <translation type="vanished">Categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="252"/>
+        <location filename="../../main_window.cc" line="258"/>
         <source>Unexpected end of file in %1</source>
         <translation>Fine imprevista del file in %1</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="316"/>
+        <location filename="../../main_window.cc" line="322"/>
         <source>Servings</source>
         <translation>Porzioni</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="365"/>
+        <location filename="../../main_window.cc" line="371"/>
         <source>Error While Updating Recipe</source>
         <translation>Errore durante l&apos;aggiornamento della ricetta</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="390"/>
+        <location filename="../../main_window.cc" line="396"/>
         <source>Error Adding Recipes to Category</source>
         <translation>Errore nell&apos;aggiungere ricette alla categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="416"/>
+        <location filename="../../main_window.cc" line="422"/>
         <source>Error Removing Recipes from Category</source>
         <translation>Errore nella rimozione delle ricette dalla categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="435"/>
+        <location filename="../../main_window.cc" line="441"/>
         <source>Error Collecting Garbage</source>
         <translation>Errore nella raccolta della spazzatura</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="444"/>
+        <location filename="../../main_window.cc" line="450"/>
         <source>About AnyMeal %1</source>
         <translation>Riguardo a AnyMeal %1</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="486"/>
+        <location filename="../../main_window.cc" line="492"/>
         <source>category</source>
         <translation>categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="489"/>
+        <location filename="../../main_window.cc" line="495"/>
         <source>not category</source>
         <translation>non categoria</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="498"/>
+        <location filename="../../main_window.cc" line="504"/>
         <source>ingredient</source>
         <translation>ingrediente</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="501"/>
+        <location filename="../../main_window.cc" line="507"/>
         <source>not ingredient</source>
         <translation>non ingrediente</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="511"/>
+        <location filename="../../main_window.cc" line="517"/>
         <source>Error Filtering Recipes</source>
         <translation>Errore filtraggio delle ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="526"/>
+        <location filename="../../main_window.cc" line="532"/>
         <source>Error Resetting Selection</source>
         <translation>Errore ripristino della selezione</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="546"/>
+        <location filename="../../main_window.cc" line="552"/>
         <source>Error fetching recipe</source>
         <translation>Errore nel recupero della ricetta</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="579"/>
+        <location filename="../../main_window.cc" line="585"/>
         <source>Export MealMaster File</source>
         <translation>Esportare il File MealMaster</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="586"/>
+        <location filename="../../main_window.cc" line="592"/>
         <source>Exporting recipes ...</source>
         <translation>Esportando le ricette ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="605"/>
+        <location filename="../../main_window.cc" line="611"/>
         <source>Failed recipe: </source>
         <translation>Ricetta fallita:</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="621"/>
+        <location filename="../../main_window.cc" line="627"/>
         <source>%1 exported and %2 failed ...</source>
         <translation>%1 esportato e %2 fallito ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="624"/>
+        <location filename="../../main_window.cc" line="630"/>
         <source>Recipes Exported</source>
         <translation>Ricette esportate</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="624"/>
+        <location filename="../../main_window.cc" line="630"/>
         <source>%1 exported and %2 failed.</source>
         <translation>%1 esportato e %2 fallito.</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="628"/>
+        <location filename="../../main_window.cc" line="634"/>
         <source>Error While Exporting</source>
         <translation>Errore durante l&apos;esportazione</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="636"/>
+        <location filename="../../main_window.cc" line="642"/>
         <source>Delete Recipes</source>
         <translation>Cancella le ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="636"/>
+        <location filename="../../main_window.cc" line="642"/>
         <source>Do you want to delete the selected recipes?</source>
         <translation>Vuoi cancellare le ricette selezionate?</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="655"/>
+        <location filename="../../main_window.cc" line="661"/>
         <source>Error Deleting Recipes</source>
         <translation>Errore nell&apos;eliminazione delle ricette</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="687"/>
+        <location filename="../../main_window.cc" line="693"/>
         <source>Detecting duplicates ...</source>
         <translation>Rilevamento duplicati ...</translation>
     </message>
     <message>
-        <location filename="../../main_window.cc" line="690"/>
+        <location filename="../../main_window.cc" line="696"/>
         <source>Found %1 duplicates ...</source>
         <translation>Trovati %1 duplicati ...</translation>
     </message>
