@@ -155,10 +155,11 @@ Section "Uninstall"
   Delete "$INSTDIR\platforms\*.dll"
   Delete "$INSTDIR\locale\sv\*.qm"
   Delete "$INSTDIR\locale\sl\*.qm"
-  Delete "$INSTDIR\locale\it\*.qm"
   Delete "$INSTDIR\locale\nl\*.qm"
-  Delete "$INSTDIR\locale\de\*.qm"
+  Delete "$INSTDIR\locale\ka\*.qm"
+  Delete "$INSTDIR\locale\it\*.qm"
   Delete "$INSTDIR\locale\fr\*.qm"
+  Delete "$INSTDIR\locale\de\*.qm"
   Delete "$INSTDIR\*.dll"
   Delete $INSTDIR\LICENSE
   Delete $INSTDIR\anymeal.exe
