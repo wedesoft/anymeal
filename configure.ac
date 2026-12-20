@@ -1,5 +1,5 @@
 AC_PREREQ([2.69])
-AC_INIT([anymeal], [1.35], [jan@wedesoft.de])
+AC_INIT([anymeal], [1.36], [jan@wedesoft.de])
 AC_CONFIG_AUX_DIR([.])
 AM_INIT_AUTOMAKE([--warnings=no-portability foreign])
 AC_CONFIG_MACRO_DIR([m4])
