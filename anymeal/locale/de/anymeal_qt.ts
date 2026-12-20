@@ -128,122 +128,122 @@
         <translation>kg/l</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="104"/>
+        <location filename="../../converter_window.cc" line="113"/>
         <source>rolled oats</source>
         <translation>Haferflocken</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="105"/>
+        <location filename="../../converter_window.cc" line="114"/>
         <source>bread crumbs</source>
         <translation>Semmelbrösel</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="106"/>
+        <location filename="../../converter_window.cc" line="115"/>
         <source>desiccated coconut</source>
         <translation>Kokosraspeln</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="107"/>
+        <location filename="../../converter_window.cc" line="116"/>
         <source>cornflour</source>
         <translation>Stärkemehl</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="108"/>
+        <location filename="../../converter_window.cc" line="117"/>
         <source>cocoa</source>
         <translation>Kakao</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="109"/>
+        <location filename="../../converter_window.cc" line="118"/>
         <source>ground almonds</source>
         <translation>gemahlene Mandeln</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="110"/>
+        <location filename="../../converter_window.cc" line="119"/>
         <source>shredded suet</source>
         <translation>zerkleinerter Talg</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="111"/>
+        <location filename="../../converter_window.cc" line="120"/>
         <source>sugar</source>
         <translation>Zucker</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="112"/>
+        <location filename="../../converter_window.cc" line="121"/>
         <source>rice</source>
         <translation>Reis</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="113"/>
+        <location filename="../../converter_window.cc" line="122"/>
         <source>haricots</source>
         <translation>Bohnen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="114"/>
+        <location filename="../../converter_window.cc" line="123"/>
         <source>lentils</source>
         <translation>Linsen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="115"/>
+        <location filename="../../converter_window.cc" line="124"/>
         <source>barley</source>
         <translation>Gerste</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="116"/>
+        <location filename="../../converter_window.cc" line="125"/>
         <source>peas</source>
         <translation>Erbsen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="117"/>
+        <location filename="../../converter_window.cc" line="126"/>
         <source>sultana</source>
         <translation>Sultaninen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="118"/>
+        <location filename="../../converter_window.cc" line="127"/>
         <source>tapioca</source>
         <translation>Tapioka</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="119"/>
+        <location filename="../../converter_window.cc" line="128"/>
         <source>ground rice</source>
         <translation>gemahlener Reis</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="120"/>
+        <location filename="../../converter_window.cc" line="129"/>
         <source>currants</source>
         <translation>Korinthen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="121"/>
+        <location filename="../../converter_window.cc" line="130"/>
         <source>semolina</source>
         <translation>Grieß</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="122"/>
+        <location filename="../../converter_window.cc" line="131"/>
         <source>raisins</source>
         <translation>Rosinen</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="123"/>
+        <location filename="../../converter_window.cc" line="132"/>
         <source>custard powder</source>
         <translation>Puddingpulver</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="124"/>
+        <location filename="../../converter_window.cc" line="133"/>
         <source>flour</source>
         <translation>Mehl</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="125"/>
+        <location filename="../../converter_window.cc" line="134"/>
         <source>milk</source>
         <translation>Milch</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="126"/>
+        <location filename="../../converter_window.cc" line="135"/>
         <source>icing sugar</source>
         <translation>Puderzucker</translation>
     </message>
     <message>
-        <location filename="../../converter_window.cc" line="127"/>
+        <location filename="../../converter_window.cc" line="136"/>
         <source>Custom</source>
         <translation>benutzerdefiniert</translation>
     </message>
@@ -890,17 +890,17 @@
         <translation type="vanished">toolBar</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="287"/>
+        <location filename="../../main_window.ui" line="288"/>
         <source>&amp;Quit</source>
         <translation>&amp;Beenden</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="296"/>
+        <location filename="../../main_window.ui" line="297"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="305"/>
+        <location filename="../../main_window.ui" line="306"/>
         <source>&amp;Import recipes</source>
         <translation>Rezepte &amp;importieren</translation>
     </message>
@@ -937,205 +937,205 @@
         <translation>Sprache</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="259"/>
+        <location filename="../../main_window.ui" line="260"/>
         <source>Tool Bar</source>
         <translation>Werkzeugleiste</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="290"/>
-        <location filename="../../main_window.ui" line="293"/>
+        <location filename="../../main_window.ui" line="291"/>
+        <location filename="../../main_window.ui" line="294"/>
         <source>Exit application</source>
         <translation>Programm beenden</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="308"/>
-        <location filename="../../main_window.ui" line="311"/>
+        <location filename="../../main_window.ui" line="309"/>
+        <location filename="../../main_window.ui" line="312"/>
         <source>Read MealMaster recipes from files</source>
         <translation>MealMaster Rezepte aus Dateien lesen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="314"/>
+        <location filename="../../main_window.ui" line="315"/>
         <source>Ctrl+I</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="323"/>
+        <location filename="../../main_window.ui" line="324"/>
         <source>Print p&amp;review</source>
         <translation>&amp;Druckvorschau</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="326"/>
-        <location filename="../../main_window.ui" line="329"/>
+        <location filename="../../main_window.ui" line="327"/>
+        <location filename="../../main_window.ui" line="330"/>
         <source>Print preview of current recipe</source>
         <translation>Druckvorschau für aktuelles Rezept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="332"/>
+        <location filename="../../main_window.ui" line="333"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="341"/>
+        <location filename="../../main_window.ui" line="342"/>
         <source>&amp;Print recipe</source>
         <translation>Rezept d&amp;rucken</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="344"/>
-        <location filename="../../main_window.ui" line="347"/>
+        <location filename="../../main_window.ui" line="345"/>
+        <location filename="../../main_window.ui" line="348"/>
         <source>Print current recipe</source>
         <translation>Drucke aktuelles Rezept</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="350"/>
+        <location filename="../../main_window.ui" line="351"/>
         <source>Ctrl+P</source>
         <translation>Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="359"/>
+        <location filename="../../main_window.ui" line="360"/>
         <source>A&amp;bout AnyMeal</source>
         <translation>Ü&amp;ber AnyMeal</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="365"/>
+        <location filename="../../main_window.ui" line="366"/>
         <source>Ctrl+B</source>
         <translation>Ctrl+B</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="374"/>
+        <location filename="../../main_window.ui" line="375"/>
         <source>&amp;Delete recipes</source>
         <translation>Rezepte &amp;löschen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="377"/>
-        <location filename="../../main_window.ui" line="380"/>
+        <location filename="../../main_window.ui" line="378"/>
+        <location filename="../../main_window.ui" line="381"/>
         <source>Delete selected recipes</source>
         <translation>Ausgewählte Rezepte löschen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="383"/>
+        <location filename="../../main_window.ui" line="384"/>
         <source>Del</source>
         <translation>Del</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="392"/>
+        <location filename="../../main_window.ui" line="393"/>
         <source>Exp&amp;ort recipes</source>
         <translation>Rezepte exp&amp;ortieren</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="395"/>
-        <location filename="../../main_window.ui" line="398"/>
+        <location filename="../../main_window.ui" line="396"/>
+        <location filename="../../main_window.ui" line="399"/>
         <source>Write MealMaster recipes to file</source>
         <translation>MealMaster Rezepte in Datei speichern</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="401"/>
+        <location filename="../../main_window.ui" line="402"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="410"/>
+        <location filename="../../main_window.ui" line="411"/>
         <source>&amp;Edit Recipe</source>
         <translation>Rezept &amp;Editieren</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="413"/>
-        <location filename="../../main_window.ui" line="416"/>
+        <location filename="../../main_window.ui" line="414"/>
+        <location filename="../../main_window.ui" line="417"/>
         <source>Edit current recipe</source>
         <translation>Aktuelles Rezept editieren</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="428"/>
+        <location filename="../../main_window.ui" line="429"/>
         <source>Collect &amp;Garbage</source>
         <translation>&amp;Müll bereinigen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="431"/>
-        <location filename="../../main_window.ui" line="434"/>
+        <location filename="../../main_window.ui" line="432"/>
+        <location filename="../../main_window.ui" line="435"/>
         <source>Delete unused categories and ingredients</source>
         <translation>Unbenutzte Kategorien und Zutaten löschen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="437"/>
+        <location filename="../../main_window.ui" line="438"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="446"/>
+        <location filename="../../main_window.ui" line="447"/>
         <source>Add &amp;to Category</source>
         <translation>&amp;Zu Kategorie Hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="455"/>
+        <location filename="../../main_window.ui" line="456"/>
         <source>Ctrl+T</source>
         <translation>Ctrl+Z</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="464"/>
+        <location filename="../../main_window.ui" line="465"/>
         <source>&amp;Remove from Category</source>
         <translation>Aus Kategorie &amp;Entfernen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="467"/>
+        <location filename="../../main_window.ui" line="468"/>
         <source>Remove from Category</source>
         <translation>Aus Kategorie Entfernen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="470"/>
+        <location filename="../../main_window.ui" line="471"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="479"/>
+        <location filename="../../main_window.ui" line="480"/>
         <source>Open Co&amp;nverter Window</source>
         <translation>Öffne Ko&amp;nverterfenster</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="482"/>
+        <location filename="../../main_window.ui" line="483"/>
         <source>Open Converter Window</source>
         <translation>Öffne Konverterfenster</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="485"/>
+        <location filename="../../main_window.ui" line="486"/>
         <source>Ctrl+U</source>
         <translation>Ctrl+U</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="518"/>
+        <location filename="../../main_window.ui" line="519"/>
         <source>Ctrl+N</source>
         <translation>Ctrl+N</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="527"/>
+        <location filename="../../main_window.ui" line="528"/>
         <source>English</source>
         <translation>Englisch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="536"/>
+        <location filename="../../main_window.ui" line="537"/>
         <source>German</source>
         <translation>Deutsch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="545"/>
+        <location filename="../../main_window.ui" line="546"/>
         <source>French</source>
         <translation>Französisch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="554"/>
+        <location filename="../../main_window.ui" line="555"/>
         <source>Italian</source>
         <translation>Italienisch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="563"/>
+        <location filename="../../main_window.ui" line="564"/>
         <source>Georgian</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="572"/>
+        <location filename="../../main_window.ui" line="573"/>
         <source>Slovenian</source>
         <translation>Slowenisch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="581"/>
+        <location filename="../../main_window.ui" line="582"/>
         <source>Dutch</source>
         <translation>Niederländisch</translation>
     </message>
@@ -1145,24 +1145,24 @@
         <translation>Schwedisch</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="494"/>
+        <location filename="../../main_window.ui" line="495"/>
         <source>Remove duplicates</source>
         <translation>Duplikate entfernen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="497"/>
-        <location filename="../../main_window.ui" line="500"/>
+        <location filename="../../main_window.ui" line="498"/>
+        <location filename="../../main_window.ui" line="501"/>
         <source>Remove duplicates in selected recipes</source>
         <translation>Duplikate in ausgewählten Rezepten entfernen</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="509"/>
+        <location filename="../../main_window.ui" line="510"/>
         <source>New</source>
         <translation>Neu</translation>
     </message>
     <message>
-        <location filename="../../main_window.ui" line="512"/>
-        <location filename="../../main_window.ui" line="515"/>
+        <location filename="../../main_window.ui" line="513"/>
+        <location filename="../../main_window.ui" line="516"/>
         <source>New recipe</source>
         <translation>Neues Rezept</translation>
     </message>
