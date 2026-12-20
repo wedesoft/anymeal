@@ -1,2 +1,8 @@
 #!/bin/sh
-./configure --prefix=/mingw64 --with-sqlite3=/mingw64 --with-x=no --with-gtest=/c/msys64/mingw64/src/gtest LIBS="-Wl,-subsystem,windows -L/mingw64/lib -lQt6Core -lQt6Widgets -lQt6Gui -lQt6PrintSupport -lQt6Svg -liconv" CFLAGS=-I/mingw64/include CXXFLAGS="-I/mingw64/include -I/mingw64/include/qt6 -I/mingw64/include/qt6/QtCore -I/mingw64/include/qt6/QtGui -I/mingw64/include/qt6/QtPrintSupport -I/mingw64/include/qt6/QtSvg -I/mingw64/include/qt6/QtWidgets"
+PATH="$MINGW_PREFIX/share/qt6/bin:$PATH" ./configure \
+  --prefix="$MINGW_PREFIX" \
+  --with-sqlite3="$MINGW_PREFIX" \
+  --with-x=no \
+  LIBS="-Wl,-subsystem,windows -L$MINGW_PREFIX/lib -lQt6Core -lQt6Widgets -lQt6Gui -lQt6PrintSupport -lQt6Svg -liconv" \
+  CFLAGS="-I$MINGW_PREFIX/include" \
+  CXXFLAGS="-I$MINGW_PREFIX/include -I$MINGW_PREFIX/include/qt6 -I$MINGW_PREFIX/include/qt6/QtCore -I$MINGW_PREFIX/include/qt6/QtGui -I$MINGW_PREFIX/include/qt6/QtPrintSupport -I$MINGW_PREFIX/include/qt6/QtSvg -I$MINGW_PREFIX/include/qt6/QtWidgets"

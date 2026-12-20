@@ -65,14 +65,15 @@ jobs:
     - uses: msys2/setup-msys2@v2
       with:
         release: false
+        msystem: UCRT64
         install: >-
-          mingw-w64-x86_64-gcc mingw-w64-x86_64-make autoconf automake make flex
-          bison git libtool mingw-w64-x86_64-sqlite3 mingw-w64-x86_64-gtest
-          mingw-w64-x86_64-iconv mingw-w64-x86_64-qt6-base
-          mingw-w64-x86_64-qt6-declarative mingw-w64-x86_64-qt6-svg
-          mingw-w64-x86_64-qt6-tools mingw-w64-x86_64-pkgconf mingw-w64-x86_64-nsis
-          mingw-w64-x86_64-icu mingw-w64-x86_64-libiconv mingw-w64-x86_64-pcre
-          mingw-w64-x86_64-pcre2
+          mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make autoconf automake make flex
+          bison git libtool mingw-w64-ucrt-x86_64-sqlite3 mingw-w64-ucrt-x86_64-gtest
+          mingw-w64-ucrt-x86_64-iconv mingw-w64-ucrt-x86_64-qt6-base
+          mingw-w64-ucrt-x86_64-qt6-declarative mingw-w64-ucrt-x86_64-qt6-svg
+          mingw-w64-ucrt-x86_64-qt6-tools mingw-w64-ucrt-x86_64-pkgconf mingw-w64-ucrt-x86_64-nsis
+          mingw-w64-ucrt-x86_64-icu mingw-w64-ucrt-x86_64-libiconv
+          mingw-w64-ucrt-x86_64-pcre2
     - name: autoreconf
       run: ./autogen.sh
     - name: configure
@@ -82,7 +83,7 @@ jobs:
     - name: check
       run: make check
     - name: nsis
-      run: makensis anymeal.nsi
+      run: makensis "-DMSYS2_PREFIX=$(cygpath -w "$MINGW_PREFIX")" anymeal.nsi
     - name: upload
       uses: actions/upload-artifact@v4
       with:
