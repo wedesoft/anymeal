@@ -32,6 +32,7 @@ public:
   static std::string translate(const char *context, const char *text);
   static double conversion_factor(int unit_index);
   static UnitType unit_type(int unit_index);
+  void retranslate(void);
   QString ingredient(int index);
   double density(int index);
   Ui::ConverterWindow m_ui;

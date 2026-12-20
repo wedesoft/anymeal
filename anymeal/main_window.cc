@@ -65,6 +65,7 @@ MainWindow::MainWindow(QWidget *parent):
   connect(m_ui.action_lang_ka, &QAction::triggered, this, &MainWindow::language_ka);
   connect(m_ui.action_lang_nl, &QAction::triggered, this, &MainWindow::language_nl);
   connect(m_ui.action_lang_sl, &QAction::triggered, this, &MainWindow::language_sl);
+  connect(m_ui.action_lang_sv, &QAction::triggered, this, &MainWindow::language_sv);
   connect(m_ui.action_open_converter, &QAction::triggered, this, &MainWindow::open_converter);
   connect(m_ui.action_about, &QAction::triggered, this, &MainWindow::about);
   connect(m_ui.title_edit, &QLineEdit::returnPressed, this, &MainWindow::filter);
@@ -123,7 +124,7 @@ void MainWindow::switch_language(const QString &country) {
     qApp->installTranslator(m_translator);
   }
   m_ui.retranslateUi(this);
-  m_converter_window.m_ui.retranslateUi(&m_converter_window);
+  m_converter_window.retranslate();
   m_import_dialog.m_ui.retranslateUi(&m_import_dialog);
   m_export_dialog.m_ui.retranslateUi(&m_export_dialog);
   m_category_picker.m_ui.retranslateUi(&m_category_picker);
@@ -173,6 +174,11 @@ void MainWindow::language_nl(void)
 void MainWindow::language_sl(void)
 {
   switch_and_set_language("sl");
+}
+
+void MainWindow::language_sv(void)
+{
+  switch_and_set_language("sv");
 }
 
 bool MainWindow::eventFilter(QObject *object, QEvent *event) {

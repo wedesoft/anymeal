@@ -247,6 +247,7 @@
     <addaction name="action_lang_ka"/>
     <addaction name="action_lang_nl"/>
     <addaction name="action_lang_sl"/>
+    <addaction name="action_lang_sv"/>
    </widget>
    <addaction name="menu_file"/>
    <addaction name="menuEdit"/>
@@ -579,6 +580,15 @@
    </property>
    <property name="text">
     <string>Dutch</string>
+   </property>
+  </action>
+  <action name="action_lang_sv">
+   <property name="icon">
+    <iconset resource="anymeal.qrc">
+     <normaloff>:/images/flag_sv.svg</normaloff>:/images/flag_sv.svg</iconset>
+   </property>
+   <property name="text">
+    <string>Swedish</string>
    </property>
   </action>
  </widget>

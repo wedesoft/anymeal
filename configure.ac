@@ -78,5 +78,6 @@ AC_OUTPUT([Makefile
            anymeal/locale/nl/Makefile
            anymeal/locale/fr/Makefile
            anymeal/locale/sl/Makefile
+           anymeal/locale/sv/Makefile
            tests/Makefile
            tests/fixtures/Makefile])

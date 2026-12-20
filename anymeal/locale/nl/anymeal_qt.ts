@@ -1140,6 +1140,11 @@
         <translation>Nederlands</translation>
     </message>
     <message>
+        <location filename="../../main_window.ui" line="591"/>
+        <source>Swedish</source>
+        <translation>Zweeds</translation>
+    </message>
+    <message>
         <location filename="../../main_window.ui" line="494"/>
         <source>Remove duplicates</source>
         <translation>Verwijder duplicaten</translation>

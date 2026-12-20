@@ -1,8 +1,11 @@
 [Desktop Entry]
 Name=anymeal
 GenericName=Recipe Manager
+GenericName[sv]=Recepthanterare
 Comment=Free recipe management software
+Comment[sv]=Fritt program för att hantera recept
 Keywords=recipes;cooking;database;
+Keywords[sv]=recept;matlagning;databas;
 StartupWMClass=anymeal
 StartupNotify=false
 Exec=anymeal

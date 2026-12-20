@@ -28,15 +28,24 @@ ConverterWindow::ConverterWindow(QWidget *parent):
   connect(m_ui.source_unit_combo, SIGNAL(currentIndexChanged(int)), this, SLOT(update_value()));
   connect(m_ui.dest_unit_combo, SIGNAL(currentIndexChanged(int)), this, SLOT(update_value()));
   connect(m_ui.preset_combo, SIGNAL(currentIndexChanged(int)), this, SLOT(change_ingredient(int)));
+  m_ui.source_unit_combo->addItems(QStringList(UNITS, QString()));
+  m_ui.dest_unit_combo->addItems(QStringList(UNITS, QString()));
+  m_ui.preset_combo->addItems(QStringList(INGREDIENTS, QString()));
+  m_ui.preset_combo->setCurrentIndex(INGREDIENTS - 1);
+  retranslate();
+}
+
+void ConverterWindow::retranslate(void) {
+  m_ui.retranslateUi(this);
   for (int i=0; i<UNITS; i++) {
     string unit = html_unit(unit_from_index(i), &translate);
-    m_ui.source_unit_combo->addItem(unit.c_str());
-    m_ui.dest_unit_combo->addItem(unit.c_str());
+    m_ui.source_unit_combo->setItemText(i, unit.c_str());
+    m_ui.dest_unit_combo->setItemText(i, unit.c_str());
   };
   for (int i=0; i<INGREDIENTS; i++) {
-    m_ui.preset_combo->addItem(ingredient(i));
+    m_ui.preset_combo->setItemText(i, ingredient(i));
   };
-  m_ui.preset_combo->setCurrentIndex(INGREDIENTS - 1);
+  update_value();
 }
 
 string ConverterWindow::translate(const char *context, const char *text) {

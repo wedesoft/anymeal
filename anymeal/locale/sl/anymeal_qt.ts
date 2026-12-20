@@ -1140,6 +1140,11 @@
         <translation>Nizozemščina</translation>
     </message>
     <message>
+        <location filename="../../main_window.ui" line="591"/>
+        <source>Swedish</source>
+        <translation>Švedščina</translation>
+    </message>
+    <message>
         <location filename="../../main_window.ui" line="494"/>
         <source>Remove duplicates</source>
         <translation>Odstrani podvojitve</translation>

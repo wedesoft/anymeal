@@ -1117,6 +1117,11 @@
         <translation>Néerlandaise</translation>
     </message>
     <message>
+        <location filename="../../main_window.ui" line="591"/>
+        <source>Swedish</source>
+        <translation>Suédois</translation>
+    </message>
+    <message>
         <location filename="../../main_window.ui" line="494"/>
         <source>Remove duplicates</source>
         <translation>Supprimer les doublons</translation>

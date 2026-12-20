@@ -4,7 +4,9 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
   <name>AnyMeal recipe management software</name>
+  <name xml:lang="sv">Recepthanteraren AnyMeal</name>
   <summary>Manage a large collection of MealMaster recipes</summary>
+  <summary xml:lang="sv">Hantera en stor samling MealMaster-recept</summary>
   <description>
     <p>
       AnyMeal is a free recipe management software developed using
@@ -12,12 +14,18 @@
       250000 MealMaster recipes, thereby allowing to import,
       export, search, display, edit, and print them.
     </p>
+    <p xml:lang="sv">
+      AnyMeal är ett fritt program för att hantera recept, utvecklat med
+      SQLite3 och Qt6. I en kokbok med över 250 000 MealMaster-recept
+      kan du importera, exportera, söka efter, visa, redigera och skriva ut recept.
+    </p>
   </description>
   <launchable type="desktop-id">de.wedesoft.anymeal.desktop</launchable>
   <screenshots>
     <screenshot type="default">
       <image>https://wedesoft.github.io/anymeal/anymeal.png</image>
       <caption>Searching recipes by title, category, and ingredient</caption>
+      <caption xml:lang="sv">Receptsökning på titel, kategori och ingrediens</caption>
     </screenshot>
   </screenshots>
   <url type="homepage">https://wedesoft.github.io/anymeal/</url>

@@ -99,6 +99,8 @@ Section "AnyMeal (required)"
   File "anymeal\locale\it\anymeal_qt.qm"
   SetOutPath "$INSTDIR\locale\sl"
   File "anymeal\locale\sl\anymeal_qt.qm"
+  SetOutPath "$INSTDIR\locale\sv"
+  File "anymeal\locale\sv\anymeal_qt.qm"
 
   SetOutPath $INSTDIR
 
@@ -145,6 +147,7 @@ Section "Uninstall"
   Delete "$INSTDIR\styles\*.dll"
   Delete "$INSTDIR\imageformats\*.dll"
   Delete "$INSTDIR\platforms\*.dll"
+  Delete "$INSTDIR\locale\sv\*.qm"
   Delete "$INSTDIR\locale\sl\*.qm"
   Delete "$INSTDIR\locale\it\*.qm"
   Delete "$INSTDIR\locale\nl\*.qm"
@@ -162,6 +165,7 @@ Section "Uninstall"
 
   ; Remove directories used
   RMDir "$SMPROGRAMS\AnyMeal"
+  RMDir "$INSTDIR\locale\sv"
   RMDir "$INSTDIR\locale\sl"
   RMDir "$INSTDIR\locale\it"
   RMDir "$INSTDIR\locale\nl"

@@ -85,6 +85,7 @@ public slots:
   void language_ka(void);
   void language_nl(void);
   void language_sl(void);
+  void language_sv(void);
   void open_converter(void);
   void remove_duplicates(void);
 protected:
