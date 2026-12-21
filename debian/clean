@@ -1,2 +1,4 @@
 tests/gtest-all.cc
+anymeal/ui_*.hh
 anymeal/moc_*.cc
+anymeal/qrc_*.cc
