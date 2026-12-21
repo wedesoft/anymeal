@@ -2,7 +2,6 @@ anymeal (1.36-1) unstable; urgency=low
 
   * new upstream release
   * debian/clean
-    - Delete anymeal/ui_*.hh so they get regenerated
     - Delete anymeal/moc_*.cc so they get regenerated
     - Delete anymeal/qrc_*.cc so they get regenerated
 
