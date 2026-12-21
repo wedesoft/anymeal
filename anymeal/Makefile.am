@@ -27,8 +27,8 @@ BUILT_SOURCES = ui_main_window.hh ui_import_dialog.hh ui_export_dialog.hh ui_edi
 
 anymeal_SOURCES = anymeal.cc main_window.cc import_dialog.cc export_dialog.cc edit_dialog.cc category_picker.cc \
 									converter_window.cc ingredient_model.cc titles_model.cc categories_model.cc instructions_model.cc \
-									category_dialog.cc category_table_model.cc rename_dialog.cc merge_dialog.cc add_dialog.cc \
-									moc_import_dialog.cc moc_main_window.cc moc_export_dialog.cc moc_edit_dialog.cc moc_ingredient_model.cc \
+									category_dialog.cc category_table_model.cc rename_dialog.cc merge_dialog.cc add_dialog.cc
+nodist_anymeal_SOURCES = moc_import_dialog.cc moc_main_window.cc moc_export_dialog.cc moc_edit_dialog.cc moc_ingredient_model.cc \
 									moc_titles_model.cc moc_categories_model.cc moc_instructions_model.cc moc_category_dialog.cc \
 									moc_category_picker.cc moc_converter_window.cc moc_category_table_model.cc moc_rename_dialog.cc \
 									moc_merge_dialog.cc moc_add_dialog.cc qrc_anymeal.cc
